@@ -1,0 +1,94 @@
+header {
+    background-color: #61A550;
+    height: 5vw;
+    display: flex;
+    justify-content: space-around;
+}
+
+.line {
+    background-color: black;
+    height: 2px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cont3, .cont1, .cont2, .cont4{
+    margin-top: 4vw;
+    display: flex;
+}
+
+button{
+    width: 30vw;
+    height: 4vw;
+    background-color: #fff;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: larger;
+}
+
+.zao{
+    margin-left: 7%;
+    font-size: larger   ;
+}
+
+.logo{
+    margin: 1vw;
+    margin-left: 2vw;
+}
+
+.text{
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: larger;
+    margin-top: 50px;
+    margin-bottom: 3%;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+.img1{
+    margin-left: 10%;
+}
+
+footer{
+    background-color: #61A550;
+    height: 195px;
+    margin-top: 10%;
+}
+
+.img2{
+    margin-bottom: 3%;
+    display: flex;
+    justify-content: center;
+}
+
+.menu{
+    font-size: x-large;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2vw;
+}
+
+.l1{
+    text-decoration: none;
+    color: #fff;
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-top: 1.5vw;
+    font-size: x-large;
+}
+
+.img3{
+    margin-left: 10%;
+}
+
+.dash{
+    margin-left: -60%;
+}
